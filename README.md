@@ -88,7 +88,7 @@ and where both meet the rules that govern them.</p>
 
 <br/>
 
-<p><sub>XINYANG, HENAN</sub></p>
+<p><sub>SHANGHAI</sub></p>
 
 <br/>
 <br/>
