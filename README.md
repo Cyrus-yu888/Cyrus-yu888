@@ -3,11 +3,9 @@
 <br/>
 <br/>
 
+<p><img src="assets/hero.svg" width="100%" alt="Cyrus Yu — Backtesting, without the illusion." /></p>
+
 <p><sub>QUANTITATIVE RESEARCH &nbsp;·&nbsp; PYTHON &nbsp;·&nbsp; AI</sub></p>
-
-<h1>Cyrus Yu</h1>
-
-<h3>Backtesting, without the illusion.</h3>
 
 <p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2600&pause=1000&color=8E8E93&center=true&vCenter=true&width=520&lines=Data+%E2%86%92+Signal+%E2%86%92+Execution+%E2%86%92+Audit;Signals+at+close.+Execution+at+open.;No+lookahead.+Ever." alt="Typing animation" /></p>
 
