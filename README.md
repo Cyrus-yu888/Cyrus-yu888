@@ -9,6 +9,8 @@
 
 <h3>Backtesting, without the illusion.</h3>
 
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2600&pause=1000&color=8E8E93&center=true&vCenter=true&width=520&lines=Data+%E2%86%92+Signal+%E2%86%92+Execution+%E2%86%92+Audit;Signals+at+close.+Execution+at+open.;No+lookahead.+Ever." alt="Typing animation" /></p>
+
 <p>Small systems. Honest numbers.<br/>
 Every signal auditable. Every trade traceable.<br/>
 No future information. Ever.</p>
@@ -70,6 +72,12 @@ Returns, drawdown and Sharpe, reported exactly as they are.</p>
 
 <p>Exploring where systematic trading meets AI-assisted development —<br/>
 and where both meet the rules that govern them.</p>
+
+<br/>
+
+<p><sub>ACTIVITY</sub></p>
+
+<p><img src="https://github-readme-activity-graph.vercel.app/graph?username=Cyrus-yu888&bg_color=00000000&color=8e8e93&line=30a14e&point=30a14e&area=true&area_color=30a14e&hide_border=true&hide_title=true" width="100%" alt="Contribution activity" /></p>
 
 <br/>
 
