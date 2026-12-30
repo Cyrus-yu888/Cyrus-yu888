@@ -73,6 +73,32 @@ and where both meet the rules that govern them.</p>
 
 <br/>
 
+<p><sub>BY THE NUMBERS</sub></p>
+
+<table>
+<tr>
+<td align="center" width="25%"><h2>MA5 × MA20</h2><sub>DUAL MOVING AVERAGE</sub></td>
+<td align="center" width="25%"><h2>T + 1</h2><sub>SIGNAL TO EXECUTION</sub></td>
+<td align="center" width="25%"><h2>11</h2><sub>AUDITED RULES, FROZEN</sub></td>
+<td align="center" width="25%"><h2>0</h2><sub>LOOKAHEAD, BY DESIGN</sub></td>
+</tr>
+</table>
+
+<br/>
+
+<p><sub>NOW</sub></p>
+
+<p>Extending the backtest engine — more strategies, stricter audits,<br/>
+and a compliance layer that checks trades against the rules<br/>
+before they ever reach the market.</p>
+
+<p><sub>NEXT</sub></p>
+
+<p>Grid and momentum strategies &nbsp;·&nbsp; Risk controls<br/>
+AI-assisted review of backtest results</p>
+
+<br/>
+
 <p><sub>ACTIVITY</sub></p>
 
 <picture>
