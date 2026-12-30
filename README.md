@@ -77,6 +77,13 @@ and where both meet the rules that govern them.</p>
 
 <p><sub>ACTIVITY</sub></p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cyrus-yu888/Cyrus-yu888/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cyrus-yu888/Cyrus-yu888/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Cyrus-yu888/Cyrus-yu888/output/github-snake.svg" width="100%" />
+</picture>
+
+
 <p><img src="https://github-readme-activity-graph.vercel.app/graph?username=Cyrus-yu888&bg_color=00000000&color=8e8e93&line=30a14e&point=30a14e&area=true&area_color=30a14e&hide_border=true&hide_title=true" width="100%" alt="Contribution activity" /></p>
 
 <br/>
